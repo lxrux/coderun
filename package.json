@@ -1,0 +1,8 @@
+{
+  "name": "coderun-task-generator",
+  "version": "1.0.0",
+  "private": true,
+  "bin": {
+    "coderun": "./coderun.js"
+  }
+}
